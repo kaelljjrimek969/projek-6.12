@@ -20,6 +20,10 @@ define_mgk_ddk_ko(
     header_deps = [
         "//kernel_device_modules-{{}}/drivers/gpu/drm/mediatek/mediatek_v2:ddk_public_headers".format(kernel_version),
     ],
+    ko_deps = [
+        "//kernel_device_modules-{{}}/drivers/gpu/drm/mediatek/mediatek_v2:mtk_panel_ext".format(kernel_version),
+        "//kernel_device_modules-{{}}/drivers/gpu/drm/mediatek/mediatek_v2/v1:mediatek_drm_v1".format(kernel_version),
+    ],
 )
 ''')
 
