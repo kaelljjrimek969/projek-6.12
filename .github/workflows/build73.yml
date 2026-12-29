@@ -12,7 +12,7 @@ jobs:
       - name: Pasang alat
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang-19 lld-19 llvm-19 bc bison flex libssl-dev libelf-dev cpio zstd kmod
+          sudo apt-get install -y clang-19 lld-19 llvm-19 bc bison flex libssl-dev libelf-dev libdw-dev cpio zstd kmod
       - name: Build kernel inti
         run: |
           set -o pipefail
