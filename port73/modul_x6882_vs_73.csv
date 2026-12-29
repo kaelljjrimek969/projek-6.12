@@ -1,0 +1,362 @@
+modul,partisi,status,lokasi_7.3
+wlan_drv_gen4m_6789,vendor_boot,mtk,vendor:connectivity/wlan/core/gen4m/build/connac1x/6789
+wmt_chrdev_wifi,vendor_boot,mtk,vendor:connectivity/wlan/adaptor/build/connac1x
+gps_pwr,vendor_boot,mtk,vendor:connectivity/gps/gps_pwr
+gps_drv_stp,vendor_boot,mtk,vendor:connectivity/gps/gps_stp
+bt_drv_connac1x,vendor_boot,mtk,vendor:connectivity/bt/mt66xx/wmt
+wmt_drv,vendor_boot,mtk,vendor:connectivity/common
+connfem,vendor_boot,mtk,vendor:connectivity/connfem
+tran_mm_collect,vendor_boot,TIDAK ADA,
+ts_device,vendor_boot,TIDAK ADA,
+thermal_space_class,vendor_boot,TIDAK ADA,
+transsion_cooler,vendor_boot,TIDAK ADA,
+shrink_slabd,vendor_boot,TIDAK ADA,
+look_around,vendor_boot,TIDAK ADA,
+hiber,vendor_boot,mtk,device:drivers/misc/hiber
+trans_sched,vendor_boot,mtk,device:drivers/misc/mediatek/sched
+thd,vendor_boot,TIDAK ADA,
+lzo_rle,vendor_boot,common,common:crypto | common:crypto/lzo-rle.c
+lzo,vendor_boot,common,common:crypto | common:crypto/lzo.c | common:fs/btrfs/lzo.c
+tran_fre,vendor_boot,TIDAK ADA,
+pnpmgr,vendor_boot,TIDAK ADA,
+tran_perf_util,vendor_boot,TIDAK ADA,
+transsion_resmonitor,vendor_boot,TIDAK ADA,
+tms_device_modules,vendor_boot,TIDAK ADA,
+nfc_i2c_tms,vendor_boot,TIDAK ADA,
+omnivision_td4376,vendor_boot,TIDAK ADA,
+focaltech_noflash_common,vendor_boot,TIDAK ADA,
+adaptive_ts,vendor_boot,mtk,device:drivers/input/touchscreen/transsion/core
+mtk_disp_sec,vendor_boot,mtk,device:drivers/gpu/drm/mediatek/mediatek_v2 | device:drivers/gpu/drm/mediatek/mediatek_v2/mtk_disp_sec.c
+spmtwam,vendor_boot,TIDAK ADA,
+pmsr,vendor_boot,common,common:net/wireless/pmsr.c | device:drivers/misc/mediatek/pmsr | device:drivers/misc/mediatek/pmsr/pmsr.c
+task_turbo,vendor_boot,mtk,device:drivers/misc/mediatek/task_turbo | device:drivers/misc/mediatek/task_turbo/task_turbo.c
+fair,vendor_boot,common,common:kernel/sched | common:kernel/sched/fair.c | device:drivers/misc/mediatek/sched/fair.c
+mtk_perf_common,vendor_boot,mtk,device:drivers/misc/mediatek/perf_common
+widevine_driver,vendor_boot,mtk,device:drivers/misc/mediatek/widevine_drm | device:drivers/misc/mediatek/widevine_drm/widevine_driver.c
+vdec_fmt,vendor_boot,mtk,device:drivers/misc/mediatek/vdec_fmt
+uload_ind,vendor_boot,mtk,device:drivers/misc/mediatek/performance | device:drivers/misc/mediatek/performance/uload_ind | device:drivers/misc/mediatek/performance/uload_ind/uload_ind.c
+load_track,vendor_boot,mtk,device:drivers/misc/mediatek/performance | device:drivers/misc/mediatek/performance/load_track | device:drivers/misc/mediatek/performance/load_track/load_track.c
+mtk_cm_mgr_mt6789,vendor_boot,mtk,device:drivers/misc/mediatek/cm_mgr_legacy_v1 | device:drivers/misc/mediatek/cm_mgr_legacy_v1/mtk_cm_mgr_mt6789.c
+camera_isp,vendor_boot,mtk,device:drivers/misc/mediatek/cameraisp/src/isp_6s | device:drivers/misc/mediatek/cameraisp/src/isp_6s/camera_isp.c
+cam_qos,vendor_boot,mtk,device:drivers/misc/mediatek/cameraisp/src/isp_6s | device:drivers/misc/mediatek/cameraisp/src/isp_6s/cam_qos.c
+camera_mem,vendor_boot,mtk,device:drivers/misc/mediatek/camera_mem | device:drivers/misc/mediatek/camera_mem/camera_mem.c
+archcounter_timesync,vendor_boot,mtk,device:drivers/misc/mediatek/cam_timesync | device:drivers/misc/mediatek/cam_timesync/archcounter_timesync.c
+camera_dip_isp6s,vendor_boot,mtk,device:drivers/misc/mediatek/cameraisp/dip/isp_6s
+camera_eeprom,vendor_boot,mtk,device:drivers/misc/mediatek/cam_cal/src | device:drivers/misc/mediatek/cam_cal/src/custom
+imgsensor_isp6s,vendor_boot,mtk,device:drivers/misc/mediatek/imgsensor/src | device:drivers/misc/mediatek/imgsensor/src/isp6s
+mtk_pm_domain_disable_unused,vendor_boot,mtk,device:drivers/soc/mediatek | device:drivers/soc/mediatek/mtk-pm-domain-disable-unused.c
+clk_disable_unused,vendor_boot,mtk,device:drivers/clk/mediatek | device:drivers/clk/mediatek/clk-disable-unused.c
+sensorhub,vendor_boot,common,common:drivers/iio/common/ssp_sensors | device:drivers/misc/mediatek/sensor/2.0/sensorhub
+hf_manager,vendor_boot,mtk,device:drivers/misc/mediatek/sensor/2.0/core | device:drivers/misc/mediatek/sensor/2.0/core/hf_manager.c
+fhctl,vendor_boot,mtk,device:drivers/clk/mediatek
+mtk_lpm_dbg_mt6789,vendor_boot,TIDAK ADA,
+mtk_lpm_plat_v1,vendor_boot,mtk,device:drivers/misc/mediatek/lpm/modules/platform/v1
+mtk_lpm_dbg_common_v1,vendor_boot,TIDAK ADA,
+mtk_lpm,vendor_boot,mtk,device:drivers/misc/mediatek/lpm
+camera_fdvt_isp51,vendor_boot,mtk,device:drivers/misc/mediatek/cameraisp/fdvt/5.1
+camera_rsc_isp60,vendor_boot,TIDAK ADA,
+mtk_irtx_pwm,vendor_boot,mtk,device:drivers/misc/mediatek/irtx | device:drivers/misc/mediatek/irtx/mtk_irtx_pwm.c
+mtk_pwm,vendor_boot,mtk,device:drivers/misc/mediatek/pwm | device:drivers/misc/mediatek/pwm/mtk_pwm.c
+trace_mmstat,vendor_boot,mtk,device:drivers/misc/mediatek/mmstat | device:drivers/misc/mediatek/mmstat/trace_mmstat.c
+sub2af,vendor_boot,mtk,device:drivers/misc/mediatek/lens/vcm/proprietary/sub2
+subaf,vendor_boot,mtk,device:drivers/misc/mediatek/lens/vcm/proprietary/sub
+main3af,vendor_boot,mtk,device:drivers/misc/mediatek/lens/vcm/proprietary/main3
+main2af,vendor_boot,mtk,device:drivers/misc/mediatek/lens/vcm/proprietary/main2
+mainaf,vendor_boot,mtk,device:drivers/misc/mediatek/lens/vcm/proprietary/main
+trancam_driver_elapsedtime,vendor_boot,TIDAK ADA,
+fpsgo,vendor_boot,TIDAK ADA,
+mtk_fpsgo,vendor_boot,TIDAK ADA,
+mtk_cm_mgr,vendor_boot,mtk,device:drivers/misc/mediatek/cm_mgr
+mtk_cm_ipi,vendor_boot,mtk,device:drivers/misc/mediatek/cm_mgr | device:drivers/misc/mediatek/cm_mgr/mtk_cm_ipi.c | device:drivers/misc/mediatek/cm_mgr_legacy_v1/mtk_cm_ipi.c
+mtk_perf_ioctl,vendor_boot,mtk,device:drivers/misc/mediatek/performance
+cpuqos_v3,vendor_boot,mtk,device:drivers/misc/mediatek/cache-auditor | device:drivers/misc/mediatek/cache-auditor/cpuqos_v3
+mtk_core_ctl,vendor_boot,mtk,device:drivers/misc/mediatek/sched
+scheduler,vendor_boot,common,common:drivers/gpu/drm/i915/gvt/scheduler.c | device:drivers/misc/mediatek/sched
+cpufreq_sugov_ext,vendor_boot,mtk,device:drivers/misc/mediatek/sched
+cpudvfs,vendor_boot,mtk,device:drivers/misc/mediatek/cpufreq_lite
+mtk_dvfsrc_start,vendor_boot,mtk,device:drivers/soc/mediatek | device:drivers/soc/mediatek/mtk-dvfsrc-start.c
+devmpu,vendor_boot,mtk,device:drivers/soc/mediatek/devmpu | device:drivers/soc/mediatek/devmpu/devmpu.c
+mcupm,vendor_boot,mtk,device:drivers/misc/mediatek/mcupm/v1 | device:drivers/misc/mediatek/mcupm/v2 | device:drivers/misc/mediatek/mcupm/v3
+mtk_cqdma,vendor_boot,common,common:drivers/dma/mediatek | common:drivers/dma/mediatek/mtk-cqdma.c | device:drivers/dma/mediatek
+mtk_heap_debug,vendor_boot,mtk,device:drivers/dma-buf/heaps | device:drivers/dma-buf/heaps/mtk_heap_debug.c
+gz_virtio_mod,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone/gz-trusty
+gz_irq_mod,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone/gz-trusty
+gz_main_mod,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone
+gz_log_mod,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone/gz-trusty
+mtk_vcodec_enc_v1,vendor_boot,TIDAK ADA,
+mtk_vcodec_dec_v1,vendor_boot,TIDAK ADA,
+mtk_vcu,vendor_boot,mtk,device:drivers/media/platform/mtk-vcu | device:drivers/media/platform/mtk-vcu/mtk_vcu.c
+mtk_vcodec_common,vendor_boot,common,common:drivers/media/platform/mediatek/vcodec/common | device:drivers/media/platform/mtk-vcodec
+mtk_jpeg,vendor_boot,common,common:drivers/media/platform/mediatek/jpeg | device:drivers/media/platform/mtk-jpeg
+vcp,vendor_boot,mtk,device:drivers/misc/mediatek/vcp/rv
+atf_logger,vendor_boot,mtk,device:drivers/misc/mediatek/atf
+mddp,vendor_boot,mtk,device:drivers/misc/mediatek/mddp | vendor:connectivity/wlan/core/gen4m/mgmt/mddp.c
+mt6789_mt6366,vendor_boot,mtk,device:sound/soc/mediatek/mt6789 | device:sound/soc/mediatek/mt6789/mt6789-mt6366.c
+aw87xxx_main,vendor_boot,TIDAK ADA,
+snd_soc_mt6366,vendor_boot,mtk,device:sound/soc/codecs
+snd_soc_mt6789_afe,vendor_boot,mtk,device:sound/soc/mediatek/mt6789
+snd_soc_mtk_scp_ultra,vendor_boot,mtk,device:sound/soc/mediatek/ultrasound/ultra_scp
+mtk_scp_ultra,vendor_boot,mtk,device:sound/soc/mediatek/ultrasound/ultra_common | device:sound/soc/mediatek/ultrasound/ultra_common/mtk-scp-ultra.c
+snd_soc_mtk_common,vendor_boot,common,common:sound/soc/mediatek/common | device:sound/soc/mediatek/common
+mtk_btcvsd,vendor_boot,common,common:sound/soc/mediatek/common | common:sound/soc/mediatek/common/mtk-btcvsd.c | device:sound/soc/mediatek/common
+snd_soc_tfa98xx,vendor_boot,mtk,device:sound/soc/codecs/tfa98xx
+snd_soc_rt5512,vendor_boot,mtk,device:sound/soc/codecs/richtek
+richtek_spm_cls,vendor_boot,mtk,device:sound/soc/codecs/richtek | device:sound/soc/codecs/richtek/richtek_spm_cls.c
+mtk_sp_spk_amp,vendor_boot,mtk,device:sound/soc/mediatek/common | device:sound/soc/mediatek/common/mtk-sp-spk-amp.c
+mtk_scp_audio,vendor_boot,TIDAK ADA,
+snd_soc_audiodsp_common,vendor_boot,mtk,device:sound/soc/mediatek/audio_dsp
+aw36515,vendor_boot,mtk,device:drivers/misc/mediatek/flashlight/v4l2/aw36515.c
+audio_ipi,vendor_boot,mtk,device:drivers/misc/mediatek/audio_ipi | device:drivers/misc/mediatek/audio_ipi/common/audio_ipi.c
+mtk_scp_audiocommon,vendor_boot,mtk,device:sound/soc/mediatek/audio_scp
+adsp,vendor_boot,mtk,device:drivers/misc/mediatek/adsp
+ocp81375,vendor_boot,mtk,device:drivers/misc/mediatek/flashlight/v4l2/ocp81375.c
+flashlight,vendor_boot,mtk,device:drivers/misc/mediatek/flashlight
+nvmem_mt635x_efuse,vendor_boot,mtk,device:drivers/nvmem
+connadp,vendor_boot,mtk,device:drivers/misc/mediatek/connectivity
+btif_drv,vendor_boot,mtk,device:drivers/misc/mediatek/btif | device:drivers/misc/mediatek/btif/common
+backlight_cooling,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/backlight_cooling.c
+charger_cooling,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/charger_cooling.c
+md_cooling_all,vendor_boot,mtk,device:drivers/thermal/mediatek
+board_temp,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/board_temp.c
+thermal_trace,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/thermal_trace.c
+thermal_generic_adc,vendor_boot,common,common:drivers/thermal | common:drivers/thermal/thermal-generic-adc.c
+pmic_temp,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/pmic_temp.c
+soc_temp_lvts,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/soc_temp_lvts.c
+mali_kbase_mt6789,vendor_boot,TIDAK ADA,
+mtk_gpufreq_mt6789,vendor_boot,mtk,device:drivers/gpu/mediatek/gpufreq/v2_legacy
+syscon_reboot_mode,vendor_boot,common,common:drivers/power/reset | common:drivers/power/reset/syscon-reboot-mode.c
+reboot_mode,vendor_boot,common,common:drivers/power/reset | common:drivers/power/reset/reboot-mode.c
+mtk_gpu_power_throttling,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_gpu_power_throttling.c
+mtk_cpu_power_throttling,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_cpu_power_throttling.c
+mtk_md_power_throttling,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_md_power_throttling.c
+mtk_bp_thl,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_bp_thl.c
+mtk_battery_oc_throttling,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_battery_oc_throttling.c
+mtk_usb_f_rndis,vendor_boot,mtk,device:drivers/misc/mediatek/usb/usb_rndis
+mtk_u_ether,vendor_boot,mtk,device:drivers/misc/mediatek/usb/usb_rndis
+c2k_usb_f_via_pcv,vendor_boot,TIDAK ADA,
+c2k_usb_f_via_modem,vendor_boot,mtk,device:drivers/misc/mediatek/usb/c2k_usb
+c2k_usb_f_via_gps,vendor_boot,TIDAK ADA,
+c2k_usb_f_via_ets,vendor_boot,mtk,device:drivers/misc/mediatek/usb/c2k_usb
+c2k_usb_f_via_atc,vendor_boot,mtk,device:drivers/misc/mediatek/usb/c2k_usb
+c2k_usb,vendor_boot,mtk,device:drivers/misc/mediatek/usb/c2k_usb
+ccci_fsm_scp,vendor_boot,mtk,device:drivers/misc/mediatek/eccci/fsm
+ccci_dpmaif,vendor_boot,mtk,device:drivers/misc/mediatek/eccci/hif
+ccci_ccif,vendor_boot,mtk,device:drivers/misc/mediatek/eccci/hif
+ccci_rtc,vendor_boot,TIDAK ADA,
+ccci_md_clk,vendor_boot,TIDAK ADA,
+mtk_ssc_dbg_v2,vendor_boot,mtk,device:drivers/misc/mediatek/ssc/debug/v2
+clk_dbg_mt6789,vendor_boot,TIDAK ADA,
+mt63xx_oc_debug,vendor_boot,TIDAK ADA,
+ccci_md_all,vendor_boot,mtk,device:drivers/misc/mediatek/eccci
+ccmni,vendor_boot,mtk,device:drivers/misc/mediatek/ccmni | device:drivers/misc/mediatek/ccmni/ccmni.c
+rps_perf,vendor_boot,mtk,device:drivers/misc/mediatek/rps | device:drivers/misc/mediatek/rps/rps_perf.c
+ccci_auxadc,vendor_boot,mtk,device:drivers/misc/mediatek/eccci | device:drivers/misc/mediatek/eccci/ccci_auxadc.c
+ccci_util_lib,vendor_boot,mtk,device:drivers/misc/mediatek/ccci_util
+mdp_drv_mt6789,vendor_boot,TIDAK ADA,
+cmdq_sec_drv,vendor_boot,mtk,device:drivers/misc/mediatek/cmdq/mailbox
+mtk_sec_heap,vendor_boot,mtk,device:drivers/dma-buf/heaps
+trusted_mem,vendor_boot,mtk,device:drivers/misc/mediatek/trusted_mem
+iommu_gz,vendor_boot,mtk,device:drivers/misc/mediatek/iommu
+gz_tz_system,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone
+gz_ipc_mod,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone/gz-trusty
+gz_trusty_mod,vendor_boot,mtk,device:drivers/misc/mediatek/geniezone/gz-trusty
+mtk_scp_vow,vendor_boot,mtk,device:sound/soc/mediatek/vow | device:sound/soc/mediatek/vow/mtk-scp-vow.c
+mtk_vow,vendor_boot,mtk,device:drivers/misc/mediatek/vow/ver01 | device:drivers/misc/mediatek/vow/ver02
+scp,vendor_boot,mtk,device:drivers/misc/mediatek/scp/cm4 | device:drivers/misc/mediatek/scp/rv
+mtk_afe_external,vendor_boot,mtk,device:sound/soc/mediatek/common | device:sound/soc/mediatek/common/mtk-afe-external.c
+mtk_swpm_dbg_v6789,vendor_boot,TIDAK ADA,
+mtk_swpm_dbg_common_v1,vendor_boot,mtk,device:drivers/misc/mediatek/swpm/modules/debug/v1
+ged,vendor_boot,mtk,device:drivers/gpu/mediatek/ged | device:drivers/gpu/mediatek/ged/src/ged.c
+mtk_gpu_qos,vendor_boot,mtk,device:drivers/gpu/mediatek/gpu_bm
+mtk_qos,vendor_boot,mtk,device:drivers/misc/mediatek/qos
+mtk_swpm,vendor_boot,mtk,device:drivers/misc/mediatek/swpm | device:drivers/misc/mediatek/swpm_legacy/mtk_swpm.c
+sspm_v3,vendor_boot,mtk,device:drivers/misc/mediatek/sspm/v3
+gt9896s,vendor_boot,mtk,device:drivers/input/touchscreen/GT9896S
+gt9886,vendor_boot,mtk,device:drivers/input/touchscreen/GT9886
+sdcard_debug,vendor_dlkm,TIDAK ADA,
+tran_fp,vendor_dlkm,mtk,device:drivers/input/fingerprint
+tran_rhi,vendor_dlkm,TIDAK ADA,
+tkv_recovery,vendor_dlkm,TIDAK ADA,
+tkv,vendor_dlkm,mtk,device:drivers/misc/transsion/tkv | device:drivers/misc/transsion/tkv/tkv.c
+sec,vendor_dlkm,common,common:drivers/net/wireless/realtek/rtw88/sec.c | device:drivers/misc/mediatek/masp
+mtk_socinfo,vendor_dlkm,common,common:drivers/soc/mediatek | common:drivers/soc/mediatek/mtk-socinfo.c | device:drivers/soc/mediatek
+mtk_mbox_mailbox,vendor_dlkm,mtk,device:drivers/mailbox | device:drivers/mailbox/mtk-mbox-mailbox.c
+mac80211,vendor_dlkm,common,common:drivers/android/wonder/mac80211.c | common:drivers/net/wireless/intel/iwlwifi/dvm/mac80211.c | common:drivers/net/wireless/intel/iwlwifi/mld/mac80211.c
+cfg80211,vendor_dlkm,common,common:drivers/net/wireless/ath/ath6kl/cfg80211.c | common:drivers/net/wireless/ath/wil6210/cfg80211.c | common:drivers/net/wireless/broadcom/brcm80211/brcmfmac/cfg80211.c
+mediatek_cpufreq_hw,vendor_dlkm,common,common:drivers/cpufreq | common:drivers/cpufreq/mediatek-cpufreq-hw.c | device:drivers/cpufreq
+meta,vendor_dlkm,TIDAK ADA,
+mt6358_accdet,vendor_dlkm,mtk,device:sound/soc/codecs | device:sound/soc/codecs/mt6358-accdet.c
+reset_ti_syscon,vendor_dlkm,common,common:drivers/reset | common:drivers/reset/reset-ti-syscon.c | device:drivers/reset
+mtk_dvfsrc_devfreq,vendor_dlkm,mtk,device:drivers/devfreq | device:drivers/devfreq/mtk-dvfsrc-devfreq.c
+mtk_dvfsrc_helper,vendor_dlkm,mtk,device:drivers/misc/mediatek/dvfsrc
+tcpci_late_sync,vendor_dlkm,mtk,device:drivers/misc/mediatek/typec/tcpc | device:drivers/misc/mediatek/typec/tcpc/tcpci_late_sync.c
+extcon_mtk_usb,vendor_dlkm,mtk,device:drivers/misc/mediatek/extcon | device:drivers/misc/mediatek/extcon/extcon-mtk-usb.c
+leds_mtk_pwm,vendor_dlkm,mtk,device:drivers/leds | device:drivers/leds/leds-mtk-pwm.c
+leds_mtk_disp,vendor_dlkm,mtk,device:drivers/leds | device:drivers/leds/leds-mtk-disp.c
+rt4831a_drv,vendor_dlkm,mtk,device:drivers/misc/mediatek/gate_ic | device:drivers/misc/mediatek/gate_ic/rt4831a_drv.c
+pwm_mtk_disp,vendor_dlkm,common,common:drivers/pwm | common:drivers/pwm/pwm-mtk-disp.c | device:drivers/pwm
+tran_water_detect,vendor_dlkm,TIDAK ADA,
+mt6358_battery,vendor_dlkm,TIDAK ADA,
+tran_auto_test,vendor_dlkm,TIDAK ADA,
+rt_pd_manager,vendor_dlkm,mtk,device:drivers/misc/mediatek/typec/tcpc | device:drivers/misc/mediatek/typec/tcpc/rt_pd_manager.c
+tran_battery_aging,vendor_dlkm,TIDAK ADA,
+mtk_tran_hvdcp20,vendor_dlkm,TIDAK ADA,
+mtk_tran_tc30,vendor_dlkm,TIDAK ADA,
+mtk_pd_charging,vendor_dlkm,mtk,device:drivers/power/supply
+mtk_pep,vendor_dlkm,mtk,device:drivers/power/supply
+mtk_pep20,vendor_dlkm,mtk,device:drivers/power/supply
+mtk_pep40,vendor_dlkm,mtk,device:drivers/power/supply
+mtk_pd_adapter,vendor_dlkm,mtk,device:drivers/power/supply | device:drivers/power/supply/mtk_pd_adapter.c
+mtk_chg_type_det,vendor_dlkm,mtk,device:drivers/power/supply | device:drivers/power/supply/mtk_chg_type_det.c
+tcpc_upm7610,vendor_dlkm,TIDAK ADA,
+tcpc_rt1711h,vendor_dlkm,mtk,device:drivers/misc/mediatek/typec/tcpc/tcpc_rt1711h.c
+rt_regmap,vendor_dlkm,mtk,device:drivers/misc/mediatek/typec/tcpc/rt-regmap.c
+mt6577_auxadc,vendor_dlkm,common,common:drivers/iio/adc | common:drivers/iio/adc/mt6577_auxadc.c | device:drivers/iio/adc/mt6577_auxadc.c
+industrialio_triggered_buffer,vendor_dlkm,common,common:drivers/iio/buffer | common:drivers/iio/buffer/industrialio-triggered-buffer.c
+kfifo_buf,vendor_dlkm,common,common:drivers/iio/buffer | common:drivers/iio/buffer/kfifo_buf.c
+isee,vendor_dlkm,mtk,device:drivers/tee/teei/510 | device:drivers/tee/teei/520
+mcDrvModule,vendor_dlkm,mtk,device:drivers/tee/gud | device:drivers/tee/gud/500/MobiCoreDriver | device:drivers/tee/gud/510/MobiCoreDriver
+teeperf,vendor_dlkm,mtk,device:drivers/tee/teeperf
+clkbuf,vendor_dlkm,mtk,device:drivers/misc/mediatek/clkbuf
+rt5133_regulator,vendor_dlkm,common,common:drivers/regulator | common:drivers/regulator/rt5133-regulator.c | device:drivers/regulator
+extdev_io_class,vendor_dlkm,mtk,device:drivers/misc/mediatek/subpmic | device:drivers/misc/mediatek/subpmic/extdev_io_class.c
+sgm41516d,vendor_dlkm,mtk,device:drivers/power/supply | device:drivers/power/supply/sgm41516d.c
+sc8950,vendor_dlkm,TIDAK ADA,
+spi_mt65xx,vendor_dlkm,common,common:drivers/spi | common:drivers/spi/spi-mt65xx.c | device:drivers/spi
+mt6789_dcm,vendor_dlkm,TIDAK ADA,
+mtk_dcm,vendor_dlkm,mtk,device:drivers/misc/mediatek/dcm | device:drivers/misc/mediatek/dcm/mtk_dcm.c
+rtc_mt6397,vendor_dlkm,common,common:drivers/rtc | common:drivers/rtc/rtc-mt6397.c | device:drivers/rtc
+i2c_mt65xx,vendor_dlkm,common,common:drivers/i2c/busses | common:drivers/i2c/busses/i2c-mt65xx.c | device:drivers/i2c/busses
+regulator_vibrator,vendor_dlkm,mtk,device:drivers/leds | device:drivers/leds/regulator-vibrator.c
+mtk_kpd,vendor_dlkm,mtk,device:drivers/input/keyboard | device:drivers/input/keyboard/mtk-kpd.c
+pidmap,vendor_dlkm,mtk,device:drivers/misc/mediatek/pidmap | device:drivers/misc/mediatek/pidmap/pidmap.c
+phy_mtk_ufs,vendor_dlkm,common,common:drivers/phy/mediatek | common:drivers/phy/mediatek/phy-mtk-ufs.c | device:drivers/phy/mediatek
+mtk_mmc,vendor_dlkm,mtk,device:drivers/mmc/host | device:drivers/mmc/host/mtk-mmc.c
+rpmb_mtk,vendor_dlkm,mtk,device:drivers/char/rpmb | device:drivers/char/rpmb/rpmb-mtk.c
+ufs_mediatek_mod,vendor_dlkm,mtk,device:drivers/ufs
+rpmb,vendor_dlkm,mtk,device:drivers/char/rpmb
+ufs_mediatek_dbg,vendor_dlkm,mtk,device:drivers/ufs | device:drivers/ufs/ufs-mediatek-dbg.c
+sd_tray,vendor_dlkm,TIDAK ADA,
+mtk_mmc_dbg,vendor_dlkm,mtk,device:drivers/mmc/host | device:drivers/mmc/host/mtk-mmc-dbg.c
+mtk_mmc_autok,vendor_dlkm,TIDAK ADA,
+cqhci,vendor_dlkm,common,common:drivers/mmc/host | device:drivers/mmc/host
+blocktag,vendor_dlkm,mtk,device:drivers/misc/mediatek/blocktag
+et5904,vendor_dlkm,TIDAK ADA,
+mt6358_regulator,vendor_dlkm,common,common:drivers/regulator | common:drivers/regulator/mt6358-regulator.c | device:drivers/regulator/mt6358-regulator.c
+spmi_mtk_pmif,vendor_dlkm,common,common:drivers/spmi | common:drivers/spmi/spmi-mtk-pmif.c | device:drivers/spmi
+mtk_spmi_pmic,vendor_dlkm,mtk,device:drivers/mfd | device:drivers/mfd/mtk-spmi-pmic.c
+regmap_spmi,vendor_dlkm,common,common:drivers/base/regmap | common:drivers/base/regmap/regmap-spmi.c
+mt63xx_debug,vendor_dlkm,mtk,device:drivers/mfd | device:drivers/mfd/mt63xx-debug.c
+mt6397,vendor_dlkm,common,common:drivers/mfd | device:drivers/mfd
+tran_expand_key,vendor_dlkm,TIDAK ADA,
+mtk_pmic_keys,vendor_dlkm,common,common:drivers/input/keyboard | common:drivers/input/keyboard/mtk-pmic-keys.c | device:drivers/input/keyboard
+mt635x_auxadc,vendor_dlkm,mtk,device:drivers/iio/adc/mt635x-auxadc.c
+mtk_pmic_wrap,vendor_dlkm,common,common:drivers/soc/mediatek | common:drivers/soc/mediatek/mtk-pmic-wrap.c | device:drivers/soc/mediatek
+musb_main,vendor_dlkm,mtk,device:drivers/misc/mediatek/usb/usb20/musb_main
+musb_boost,vendor_dlkm,mtk,device:drivers/misc/mediatek/usb/usb_boost
+musb_hdrc,vendor_dlkm,common,common:drivers/usb/musb | device:drivers/misc/mediatek/usb/usb20
+tcpc_class,vendor_dlkm,mtk,device:drivers/misc/mediatek/typec/tcpc
+tran_otg,vendor_dlkm,TIDAK ADA,
+mtk_charger_framework,vendor_dlkm,mtk,device:drivers/power/supply
+tran_chg,vendor_dlkm,TIDAK ADA,
+mtk_charger_algorithm_class,vendor_dlkm,mtk,device:drivers/power/supply | device:drivers/power/supply/mtk_charger_algorithm_class.c
+charger_class,vendor_dlkm,mtk,device:drivers/power/supply | device:drivers/power/supply/charger_class.c
+tran_common_class,vendor_dlkm,TIDAK ADA,
+thermal_interface,vendor_boot,mtk,device:drivers/thermal/mediatek | device:drivers/thermal/mediatek/thermal_interface.c
+mtk_gpufreq_wrapper,vendor_boot,mtk,device:drivers/gpu/mediatek/gpufreq/v2
+mtk_gpu_hal,vendor_boot,mtk,device:drivers/gpu/mediatek/hal
+mtk_pbm,vendor_boot,mtk,device:drivers/misc/mediatek/pbm | device:drivers/misc/mediatek/pbm/mtk_pbm.c
+mtk_mdpm,vendor_boot,mtk,device:drivers/misc/mediatek/mdpm | device:drivers/misc/mediatek/mdpm/mtk_mdpm.c
+mtk_dynamic_loading_throttling,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_dynamic_loading_throttling.c
+mtk_low_battery_throttling,vendor_boot,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/mtk_low_battery_throttling.c
+pmic_lvsys_notify,vendor_dlkm,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/pmic_lvsys_notify.c
+pmic_lbat_service,vendor_dlkm,mtk,device:drivers/misc/mediatek/power_throttling | device:drivers/misc/mediatek/power_throttling/pmic_lbat_service.c
+gpueb,vendor_boot,mtk,device:drivers/gpu/mediatek/gpueb/gpueb.c
+mtk_tinysys_ipi,vendor_boot,mtk,device:drivers/soc/mediatek | device:drivers/soc/mediatek/mtk_tinysys_ipi.c
+mtk_rpmsg_mbox,vendor_boot,mtk,device:drivers/rpmsg | device:drivers/rpmsg/mtk_rpmsg_mbox.c
+mtk_mbox,vendor_boot,mtk,device:drivers/soc/mediatek | device:drivers/soc/mediatek/mtk-mbox.c
+mtk_ssc,vendor_boot,mtk,device:drivers/misc/mediatek/ssc
+tinysys_scmi,vendor_dlkm,mtk,device:drivers/misc/mediatek/tinysys_scmi
+adapter_class,vendor_dlkm,mtk,device:drivers/power/supply | device:drivers/power/supply/adapter_class.c
+pd_dbg_info,vendor_dlkm,mtk,device:drivers/misc/mediatek/typec/tcpc | device:drivers/misc/mediatek/typec/tcpc/pd_dbg_info.c
+phy_mtk_tphy,vendor_dlkm,common,common:drivers/phy/mediatek | common:drivers/phy/mediatek/phy-mtk-tphy.c | device:drivers/phy/mediatek
+phy_generic,vendor_dlkm,common,common:drivers/usb/phy | common:drivers/usb/phy/phy-generic.c
+8250_mtk,vendor_dlkm,common,common:drivers/tty/serial/8250 | common:drivers/tty/serial/8250/8250_mtk.c | device:drivers/tty/serial/8250
+mtk_uart_apdma,vendor_dlkm,common,common:drivers/dma/mediatek | common:drivers/dma/mediatek/mtk-uart-apdma.c | device:drivers/dma/mediatek
+aee_rs,vendor_dlkm,mtk,device:drivers/misc/mediatek/aee/aed | device:drivers/misc/mediatek/aee/aed/aee_rs.c
+mediatek_drm,vendor_dlkm,common,common:drivers/gpu/drm/mediatek | device:drivers/gpu/drm/mediatek | device:drivers/gpu/drm/mediatek/mediatek_v2
+leds_mtk,vendor_dlkm,mtk,device:drivers/leds | device:drivers/leds/leds-mtk.c
+transsion_tranlog,vendor_boot,TIDAK ADA,
+td4376_fhdp_dsi_vdo_lce_inx_120hz_x6882,vendor_dlkm,TIDAK ADA,
+ft8725_fhdp_dsi_vdo_txd_boe_120hz_x6882,vendor_dlkm,TIDAK ADA,
+opsMediator,vendor_boot,TIDAK ADA,
+tran_drm_panel_i2c,vendor_dlkm,TIDAK ADA,
+mtk_panel_ext,vendor_dlkm,mtk,device:drivers/gpu/drm/mediatek/dummy_drm | device:drivers/gpu/drm/mediatek/dummy_drm/mtk_panel_ext.c | device:drivers/gpu/drm/mediatek/mediatek_v2
+mtk_mml,vendor_dlkm,mtk,device:drivers/gpu/drm/mediatek/mml
+mtk_sync,vendor_dlkm,mtk,device:drivers/gpu/drm/mediatek/dummy_drm | device:drivers/gpu/drm/mediatek/dummy_drm/mtk_sync.c | device:drivers/gpu/drm/mediatek/mediatek_v2
+mtk_slbc,vendor_dlkm,mtk,device:drivers/misc/mediatek/slbc
+cmdq_helper_inf,vendor_dlkm,mtk,device:drivers/misc/mediatek/mdp | device:drivers/misc/mediatek/mdp/cmdq_helper_inf.c
+cmdq_platform_mt6789,vendor_dlkm,mtk,device:drivers/misc/mediatek/cmdq/mailbox/cmdq-platform-mt6789.c
+mtk_cmdq_drv_ext,vendor_dlkm,mtk,device:drivers/misc/mediatek/cmdq/mailbox
+vcp_status,vendor_dlkm,mtk,device:drivers/misc/mediatek/vcp/rv | device:drivers/misc/mediatek/vcp/rv/vcp_status.c | device:drivers/misc/mediatek/vcp/rv_v2/vcp_status.c
+irq_dbg,vendor_dlkm,mtk,device:drivers/misc/mediatek/sda | device:drivers/misc/mediatek/sda/irq-dbg.c
+system_heap,vendor_dlkm,common,common:drivers/dma-buf/heaps | common:drivers/dma-buf/heaps/system_heap.c | device:drivers/dma-buf/heaps
+mtk_mm_heap,vendor_dlkm,TIDAK ADA,
+iommu_test,vendor_dlkm,mtk,device:drivers/misc/mediatek/iommu | device:drivers/misc/mediatek/iommu/iommu_test.c
+mtk_iommu,vendor_dlkm,common,common:drivers/iommu | common:drivers/iommu/mtk_iommu.c | device:drivers/iommu
+iommu_debug,vendor_dlkm,mtk,device:drivers/misc/mediatek/iommu | device:drivers/misc/mediatek/iommu/iommu-debug.c
+iommu_secure,vendor_dlkm,mtk,device:drivers/misc/mediatek/iommu | device:drivers/misc/mediatek/iommu/iommu-secure.c
+mmqos_mt6789,vendor_dlkm,mtk,device:drivers/interconnect/mediatek/mmqos-mt6789.c
+mmqos_common,vendor_dlkm,mtk,device:drivers/interconnect/mediatek
+mtk_mmdvfs_debug,vendor_dlkm,mtk,device:drivers/misc/mediatek/mmdvfs | device:drivers/misc/mediatek/mmdvfs/mtk-mmdvfs-debug.c
+mtk_mmdvfs,vendor_dlkm,mtk,device:drivers/soc/mediatek | device:drivers/soc/mediatek/mtk-mmdvfs.c
+mmprofile,vendor_dlkm,mtk,device:drivers/misc/mediatek/mmp/dummy | device:drivers/misc/mediatek/mmp/dummy/mmprofile.c | device:drivers/misc/mediatek/mmp/src
+mtk_icc_core,vendor_dlkm,mtk,device:drivers/misc/mediatek/mtk-interconnect
+mtk_swpm_perf_arm_pmu,vendor_dlkm,mtk,device:drivers/misc/mediatek/swpm
+arm_dsu_pmu,vendor_dlkm,common,common:drivers/perf | common:drivers/perf/arm_dsu_pmu.c
+mtk_smi_dbg,vendor_dlkm,mtk,device:drivers/misc/mediatek/smi | device:drivers/misc/mediatek/smi/mtk-smi-dbg.c
+emi,vendor_dlkm,mtk,device:drivers/memory/mediatek
+emi_mpu,vendor_dlkm,mtk,device:drivers/memory/mediatek
+mtk_smi,vendor_dlkm,common,common:drivers/memory | common:drivers/memory/mtk-smi.c | device:drivers/memory
+mtk_emi,vendor_dlkm,mtk,device:drivers/interconnect/mediatek | device:drivers/interconnect/mediatek/mtk-emi.c
+mtk_dvfsrc_regulator,vendor_dlkm,common,common:drivers/regulator | common:drivers/regulator/mtk-dvfsrc-regulator.c | device:drivers/regulator
+mtk_dvfsrc,vendor_dlkm,common,common:drivers/soc/mediatek | common:drivers/soc/mediatek/mtk-dvfsrc.c | device:drivers/soc/mediatek
+mtk_dramc,vendor_dlkm,mtk,device:drivers/memory/mediatek
+clk_fmeter_mt6789,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-fmeter-mt6789.c
+pd_chk_mt6789,vendor_dlkm,TIDAK ADA,
+clk_chk_mt6789,vendor_dlkm,mtk,device:drivers/clk/mediatek/clkchk-mt6789.c
+clk_bringup,vendor_dlkm,mtk,device:drivers/clk/mediatek | device:drivers/clk/mediatek/clk-bringup.c
+mtk_scpsys_bringup,vendor_dlkm,mtk,device:drivers/soc/mediatek | device:drivers/soc/mediatek/mtk-scpsys-bringup.c
+mtk_scpsys_mt6789,vendor_dlkm,mtk,device:drivers/soc/mediatek/mtk-scpsys-mt6789.c
+mtk_scpsys,vendor_dlkm,common,common:drivers/pmdomain/mediatek | common:drivers/pmdomain/mediatek/mtk-scpsys.c | device:drivers/soc/mediatek
+clk_mt6789_mfgcfg,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-mfgcfg.c
+clk_mt6789_impen,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-impen.c
+clk_mt6789_disp_dsc,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-disp_dsc.c
+clk_mt6789_vcodec,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-vcodec.c
+clk_mt6789_bus,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-bus.c
+clk_mt6789_i2c,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-i2c.c
+clk_mt6789_img,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-img.c
+clk_mt6789_mmsys,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-mmsys.c
+clk_mt6789_cam,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-cam.c
+clk_mt6789_audiosys,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789-audiosys.c
+clk_mt6789,vendor_dlkm,mtk,device:drivers/clk/mediatek/clk-mt6789.c
+clk_common,vendor_dlkm,mtk,device:drivers/clk/mediatek
+pinctrl_mtk_common_v2_debug,vendor_dlkm,mtk,device:drivers/pinctrl/mediatek | device:drivers/pinctrl/mediatek/pinctrl-mtk-common-v2_debug.c
+pinctrl_mt6789,vendor_dlkm,mtk,device:drivers/pinctrl/mediatek | device:drivers/pinctrl/mediatek/pinctrl-mt6789.c
+pinctrl_mtk_v2,vendor_dlkm,mtk,device:drivers/pinctrl/mediatek
+device_apc_mt6789,vendor_dlkm,mtk,device:drivers/soc/mediatek/devapc
+device_apc_common,vendor_dlkm,mtk,device:drivers/soc/mediatek/devapc
+sec_rng,vendor_dlkm,mtk,device:drivers/char/hw_random | device:drivers/char/hw_random/sec-rng.c
+mtk_wdt,vendor_dlkm,common,common:drivers/watchdog | common:drivers/watchdog/mtk_wdt.c | device:drivers/watchdog
+nvmem_mtk_devinfo,vendor_dlkm,mtk,device:drivers/nvmem
+mtk_printk_ctrl,vendor_dlkm,mtk,device:drivers/misc/mediatek/mtprintk | device:drivers/misc/mediatek/mtprintk/mtk_printk_ctrl.c
+monitor_hang,vendor_dlkm,mtk,device:drivers/misc/mediatek/monitor_hang
+tnek,vendor_boot,mtk,device:drivers/misc/transsion/tnek
+aee_hangdet,vendor_dlkm,mtk,device:drivers/misc/mediatek/aee/hangdet
+aee_aed,vendor_dlkm,mtk,device:drivers/misc/mediatek/aee/aed
+mtk_disp_notify,vendor_dlkm,mtk,device:drivers/gpu/drm/mediatek/dummy_drm | device:drivers/gpu/drm/mediatek/dummy_drm/mtk_disp_notify.c | device:drivers/gpu/drm/mediatek/mediatek_v2
+mrdump,vendor_dlkm,mtk,device:drivers/misc/mediatek/aee/mrdump
+log_store,vendor_dlkm,mtk,device:drivers/misc/mediatek/log_store | device:drivers/misc/mediatek/log_store/log_store.c
+dbgtop_drm,vendor_dlkm,mtk,device:drivers/misc/mediatek/sda | device:drivers/misc/mediatek/sda/dbgtop-drm.c
+bootprof,vendor_dlkm,mtk,device:drivers/misc/mediatek/mtprof
+mkp,vendor_dlkm,mtk,device:drivers/misc/mediatek/mkp

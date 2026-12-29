@@ -1,0 +1,51 @@
+name: Modul MT6789 7.3 (jangan diflash)
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: kit
+          sparse-checkout: port73
+      - uses: actions/checkout@v4
+        with:
+          repository: ramabondanp/android_kernel_common-7.3
+          ref: 9a78c7cef555d4d411fef3209305edd4d74da85b
+          path: common
+      - uses: actions/checkout@v4
+        with:
+          repository: ramabondanp/alps-kernel_device_modules
+          ref: 422a50a34b2ffaa756fdc7f71e435aa4fad6d08c
+          path: device
+      - name: Pasang alat
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang-19 lld-19 llvm-19 bc bison flex libssl-dev libelf-dev libdw-dev cpio zstd kmod
+      - name: Patch driver
+        run: git -C device apply "$GITHUB_WORKSPACE/kit/port73/mt6789-73.patch"
+      - name: Build kernel inti
+        run: |
+          set -o pipefail
+          M="make -C common ARCH=arm64 LLVM=-19 O=$GITHUB_WORKSPACE/out"
+          $M gki_defconfig
+          common/scripts/config --file out/.config -d LTO_CLANG_FULL -d LTO_CLANG_THIN -e LTO_NONE \
+            -d DEBUG_INFO_BTF -d TRIM_UNUSED_KSYMS
+          $M olddefconfig
+          $M -j$(nproc) Image modules 2>&1 | tee kernel.log
+      - name: Build modul MT6789
+        run: |
+          set -o pipefail
+          NM=llvm-nm-19 python3 -I kit/port73/modul.py common device out km LLVM=-19 2>&1 | tee modul.log
+      - name: Kumpulkan hasil
+        if: always()
+        run: |
+          mkdir -p hasil
+          cp kernel.log modul.log km/belum_ada.csv hasil/ || true
+          find km -name '*.ko' -exec cp {} hasil/ \; || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: modul-mt6789-73
+          path: hasil

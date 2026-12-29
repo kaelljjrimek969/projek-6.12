@@ -1,0 +1,61 @@
+diff --git a/drivers/mfd/mt6358-irq.c b/drivers/mfd/mt6358-irq.c
+index df0dfef..9d06b0c 100644
+--- a/drivers/mfd/mt6358-irq.c
++++ b/drivers/mfd/mt6358-irq.c
+@@ -308,7 +308,7 @@ int mt6358_irq_init(struct mt6397_chip *chip)
+ 				     irqd->pmic_ints[i].en_reg_shift * j, 0);
+ 	}
+ 
+-	chip->irq_domain = irq_domain_add_linear(chip->dev->of_node,
++	chip->irq_domain = irq_domain_create_linear(of_fwnode_handle(chip->dev->of_node),
+ 						 irqd->num_pmic_irqs,
+ 						 &mt6358_irq_domain_ops, chip);
+ 	if (!chip->irq_domain) {
+diff --git a/drivers/mfd/mt6397-irq.c b/drivers/mfd/mt6397-irq.c
+index 2924919..40f3897 100644
+--- a/drivers/mfd/mt6397-irq.c
++++ b/drivers/mfd/mt6397-irq.c
+@@ -191,7 +191,7 @@ int mt6397_irq_init(struct mt6397_chip *chip)
+ 	regmap_write(chip->regmap, chip->int_con[1], 0x0);
+ 
+ 	chip->pm_nb.notifier_call = mt6397_irq_pm_notifier;
+-	chip->irq_domain = irq_domain_add_linear(chip->dev->of_node,
++	chip->irq_domain = irq_domain_create_linear(of_fwnode_handle(chip->dev->of_node),
+ 						 MT6397_IRQ_NR,
+ 						 &mt6397_irq_domain_ops,
+ 						 chip);
+diff --git a/drivers/mmc/host/mtk-sd.c b/drivers/mmc/host/mtk-sd.c
+index 70528c1..85648b9 100644
+--- a/drivers/mmc/host/mtk-sd.c
++++ b/drivers/mmc/host/mtk-sd.c
+@@ -1690,7 +1690,7 @@ static irqreturn_t msdc_cmdq_irq(struct msdc_host *host, u32 intsts)
+ 			cmd_err, dat_err, intsts);
+ 	}
+ 
+-	return cqhci_irq(mmc, 0, cmd_err, dat_err);
++	return cqhci_irq(mmc, cmd_err, dat_err);
+ }
+ 
+ static irqreturn_t msdc_irq(int irq, void *dev_id)
+@@ -2835,7 +2835,7 @@ static int msdc_drv_probe(struct platform_device *pdev)
+ 		mmc->f_min = DIV_ROUND_UP(host->src_clk_freq, 4 * 4095);
+ 
+ 	if (!(mmc->caps & MMC_CAP_NONREMOVABLE) &&
+-	    !mmc_can_gpio_cd(mmc) &&
++	    !mmc_host_can_gpio_cd(mmc) &&
+ 	    host->dev_comp->use_internal_cd) {
+ 		/*
+ 		 * Is removable but no GPIO declared, so
+diff --git a/drivers/tty/serial/8250/8250_mtk.c b/drivers/tty/serial/8250/8250_mtk.c
+index 5488db2..bb69162 100644
+--- a/drivers/tty/serial/8250/8250_mtk.c
++++ b/drivers/tty/serial/8250/8250_mtk.c
+@@ -2859,7 +2859,7 @@ static irqreturn_t wakeup_irq_handler_bottom_half(int irq, void *dev_id)
+ 	struct mtk8250_data *data = NULL;
+ 	struct uart_8250_port *up = NULL;
+ 	u64 wakeup_time[7] = {0};
+-	int rx_state,wakeup_cb_exists = 0;
++	int rx_state = 0, wakeup_cb_exists = 0;
+ 	unsigned int uart_fcr = 0;
+ 	unsigned int xoff;
+ 	struct mtk8250_uart_info reg_dump = {{0},{0}};
