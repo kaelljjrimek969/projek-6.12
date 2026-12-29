@@ -10,8 +10,10 @@ CLK = 'fmeter-mt6789 mt6789-audiosys mt6789-bus mt6789-cam mt6789-disp_dsc mt678
 MODS = {
     'drivers/clk/mediatek': {**{'clk-' + n: ['clk-' + n] for n in CLK},
                              'clkchk-mt6789': ['clkchk-mt6789'], 'clkdbg-mt6789': ['clkdbg-mt6789'],
-                             'mtk-pd-chk-mt6789': ['mtk-pd-chk-mt6789']},
-    'drivers/pinctrl/mediatek': {n: [n] for n in ['pinctrl-mt6789', 'pinctrl-paris', 'pinctrl-mtk-common-v2', 'mtk-eint']},
+                             'mtk-pd-chk-mt6789': ['mtk-pd-chk-mt6789'],
+                             **{n: [n] for n in ['clk-mtk', 'clk-gate', 'clk-mux', 'clk-pll', 'clk-fmeter',
+                                                 'clkchk', 'clkdbg', 'mtk-pd-chk']}},
+    'drivers/pinctrl/mediatek': {n: [n] for n in ['pinctrl-mt6789', 'pinctrl-paris', 'pinctrl-mtk-common-v2', 'pinctrl-mtk-common-v2_debug', 'mtk-eint']},
     'drivers/soc/mediatek': {n: [n] for n in ['mtk-scpsys-mt6789', 'mtk-scpsys', 'mtk-pmic-wrap']},
     'drivers/watchdog': {'mtk_wdt': ['mtk_wdt']},
     'drivers/tty/serial/8250': {'8250_mtk': ['8250_mtk']},
@@ -20,16 +22,21 @@ MODS = {
     'drivers/regulator': {n: [n] for n in ['mt6358-regulator', 'rt5133-regulator']},
     'drivers/mfd': {'mt6397': ['mt6397-core', 'mt6397-irq', 'mt6358-irq']},
     'drivers/iommu': {'mtk_iommu': ['mtk_iommu']},
-    'drivers/mmc/host': {'mtk-sd': ['mtk-sd']},
+    'drivers/memory': {'mtk-smi': ['mtk-smi']},
+    'drivers/mmc/host': {'mtk-sd': ['mtk-sd'], 'cqhci': ['cqhci-core', 'cqhci-crypto']},
+    'drivers/misc/mediatek/iommu': {n: [n] for n in ['iommu-debug', 'mtk-iommu-util']},
+    'drivers/misc/mediatek/smi': {'mtk-smi-dbg': ['mtk-smi-dbg']},
+    'drivers/misc/mediatek/subpmic': {'extdev_io_class': ['extdev_io_class']},
+    'drivers/misc/mediatek/sda': {'irq-dbg': ['irq-dbg']},
     'drivers/rtc': {'rtc-mt6397': ['rtc-mt6397']},
     'drivers/input/keyboard': {n: [n] for n in ['mtk-pmic-keys', 'mtk-kpd']},
-    'drivers/ufs': {'ufs-mediatek-mod': ['ufs-mediatek']},
+    'drivers/ufs': {'ufs-mediatek-mod': ['ufs-mediatek', 'ufs-mediatek-mbrain', 'ufs-mediatek-sysfs', 'ufs-mediatek-mimic']},
     'drivers/usb/mtu3': {'mtu3': 'mtu3_plat mtu3_core mtu3_host mtu3_gadget_ep0 mtu3_gadget mtu3_qmu mtu3_dr mtu3_debugfs mtu3_trace'.split()},
 }
-KD = 'drivers/pinctrl/mediatek drivers/pinctrl drivers/ufs/core drivers/ufs/host drivers/tty/serial/8250 drivers/mmc/host drivers/iommu drivers/usb/typec drivers/usb/gadget drivers/usb/gadget/function drivers/usb/host'.split()
-DD = 'drivers/clk/mediatek drivers/pinctrl/mediatek include drivers/misc/mediatek/include drivers/mmc/host drivers/misc/mediatek/iommu drivers/usb/typec drivers/power/supply'.split()
+KD = 'drivers/pinctrl/mediatek drivers/pinctrl drivers/ufs/core drivers/ufs/host drivers/tty/serial/8250 drivers/mmc/host drivers/iommu drivers/usb/typec drivers/usb/gadget drivers/usb/gadget/function drivers/usb/host kernel'.split()
+DD = 'drivers/clk/mediatek drivers/pinctrl/mediatek include drivers/misc/mediatek/include drivers/mmc/host drivers/misc/mediatek/iommu drivers/usb/typec drivers/power/supply drivers/iommu include/soc/mediatek drivers/misc/mediatek/mminfra'.split()
 DEFS = ['CONFIG_DEVICE_MODULES_' + n + '_MODULE' for n in ('EINT_MTK', 'MTK_SMI', 'MTK_IOMMU', 'MTK_IOMMU_UTIL')]
-DEFS += ['CONFIG_MTK_IOMMU_MISC_MODULE', 'CONFIG_MTK_IOMMU_MISC_DBG_MODULE', 'CONFIG_DEVICE_MODULES_USB_MTU3_DUAL_ROLE']
+DEFS += ['CONFIG_MTK_IOMMU_MISC_MODULE', 'CONFIG_MTK_IOMMU_MISC_DBG_MODULE', 'CONFIG_MTK_IRQ_DBG_MODULE', 'CONFIG_DEVICE_MODULES_USB_MTU3_DUAL_ROLE']
 
 INC = ' '.join([f'-I{D}/include', f'-I{D}/include/uapi',
     '-I$(srctree)/arch/arm64/include', '-I$(objtree)/arch/arm64/include/generated',
