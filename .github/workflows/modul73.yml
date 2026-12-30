@@ -1,4 +1,4 @@
-name: Modul MT6789 7.3 (jangan diflash)
+name: Semua modul X6882 7.3 (jangan diflash)
 on: workflow_dispatch
 jobs:
   build:
@@ -19,6 +19,16 @@ jobs:
           repository: ramabondanp/alps-kernel_device_modules
           ref: 422a50a34b2ffaa756fdc7f71e435aa4fad6d08c
           path: device
+      - uses: actions/checkout@v4
+        with:
+          repository: ramabondanp/alps-vendor_mediatek_kernel_modules
+          ref: 3e532cfb8ee7b082c3e186f3a48ec54e65d929df
+          path: vendor
+      - uses: actions/checkout@v4
+        with:
+          repository: ramabondanp/x6871-kernel-manifest
+          ref: 53250f646a6ceb9674ecf875b03ec2592234bcd5
+          path: manifest
       - name: Pasang alat
         run: |
           sudo apt-get update
@@ -34,18 +44,26 @@ jobs:
             -d DEBUG_INFO_BTF -d TRIM_UNUSED_KSYMS
           $M olddefconfig
           $M -j$(nproc) Image modules 2>&1 | tee kernel.log
-      - name: Build modul MT6789
+      - name: Build semua modul
         run: |
           set -o pipefail
-          NM=llvm-nm-19 python3 -I kit/port73/modul.py common device out km LLVM=-19 2>&1 | tee modul.log
+          LLVMV=-19 NM=llvm-nm-19 J=$(nproc) bash kit/port73/full/bangun.sh common device vendor manifest out/Module.symvers work 2>&1 | tee bangun.log
       - name: Kumpulkan hasil
         if: always()
         run: |
-          mkdir -p hasil
-          cp kernel.log modul.log km/belum_ada.csv hasil/ || true
-          find km -name '*.ko' -exec cp {} hasil/ \; || true
+          mkdir -p laporan modul
+          cp kernel.log bangun.log laporan/ || true
+          cp work/*.log work/belum_ada.csv work/out/*.txt laporan/ || true
+          find work/out -name '*.ko' -exec cp {} modul/ \; || true
+          llvm-strip-19 --strip-debug modul/*.ko || true
+          ls modul > laporan/daftar_modul.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: modul-mt6789-73
-          path: hasil
+          name: laporan-73
+          path: laporan
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: modul-x6882-73
+          path: modul
