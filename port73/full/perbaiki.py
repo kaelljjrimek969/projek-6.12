@@ -93,6 +93,12 @@ edit('sound/soc/mediatek/mt6789/mt6789-afe-pcm.c', lambda t:
      t.replace('.pcm_construct', '.pcm_new').replace('.pcm_destruct', '.pcm_free'))
 for h in D.rglob('tcpc_rt1711h.c'):
     edit(h.relative_to(D), lambda t: re.sub(r'devm_gpio_request\(([^,]+),\s*([^,]+),', r'devm_gpio_request_one(\1, \2, GPIOF_IN,', t))
+# simbol IIO berada di namespace IIO_CONSUMER; modul harus mengimpornya
+for h in D.rglob('*.c'):
+    t = h.read_text(errors='surrogateescape')
+    if re.search(r'\b(devm_)?iio_(channel_get|channel_release|read_channel_\w+)\(', t) \
+            and 'IIO_CONSUMER' not in t:
+        h.write_text(t + '\nMODULE_IMPORT_NS("IIO_CONSUMER");\n', errors='surrogateescape')
 if len(sys.argv) > 2:
     for h in Path(sys.argv[2]).glob('connectivity/bt/mt66xx/wmt/*.c'):
         t = h.read_text(errors='surrogateescape')
